@@ -1,0 +1,4 @@
+﻿event_id,event_time,node_id,area_id,disp_mm,disp_rate,tilt_deg,rain_mmh,soil_pct,temp_hum,env_idx,intruder_state,warning_level,alarm_state,handle_state,triggers,summary,source,handled_at
+1,2026-07-18 16:40:00,NODE-B,north-ground,25.6,1.96,0.49,22,67.9,25.3℃ / 81%RH,噪 61.7dB · 烟 0.06 · 气 0.33,无,1,已解除,已解除,含水率快速上升 / 综合风险指数升高（0.63）,综合风险指数 0.55 > 0.55；含水率上升速率 0.16/h ≥ 0.15/h,demo,2026-07-18 20:40:00
+2,2026-07-18 18:00:00,NODE-A,north-pit,27.03,3.74,0.48,22,71.8,25.1℃ / 83%RH,噪 61.5dB · 烟 0.06 · 气 0.33,无,2,已解除,已解除,位移速率超限,位移速率 3.74 mm/h ≥ 3.0 mm/h,demo,2026-07-18 20:40:00
+3,2026-07-18 18:50:00,NODE-C + AI,gate-east,31.46,4.44,0.46,22,79.5,24.6℃ / 87%RH,噪 61.0dB · 烟 0.06 · 气 0.33,确认,3,已解除,已解除,累计位移超限 / 位移速率超限 / 人员闯入（PIR + AI 双确认） / 临边越线（AI 确认 + 红外对射遮挡）,累计位移 30.7 mm 且速率 4.42 mm/h 双控叠加；人员闯入经 PIR + AI 双确认，且临边红外对射被遮挡,demo,2026-07-18 20:40:00

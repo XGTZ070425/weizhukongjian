@@ -1,0 +1,559 @@
+{
+  "url": "http://127.0.0.1:4413/",
+  "finishedAt": "2026-12-18T19:38:47.689Z",
+  "durationMs": 632121,
+  "total": 103,
+  "passed": 103,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "页面标题与中文语言标记",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "品牌标识（纬筑空间 PITGUARD）渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演示声明可见（仿真数据，未连接真实现场）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "尊重 reduces-motion 偏好：动效时长变量归零",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "WebGL 画布初始化成功且尺寸正常",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "WebGL 不可用时降级层未意外显示",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Nudge CSS 变量在 :root 全部声明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "样式表消费 --site-* 变量",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "HUD 面板 / 3D 标签 / AI 摄像头画布渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "左右 HUD 列内部可滚动（overflow-y: auto）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "总览页无页面级滚动溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "3D 设备标签显示中文短名 + 设备编号",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "AI 监控画布 480×270 且提供 7 路摄像头切换",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "顶栏暂停按钮生效（切换为“继续仿真”）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "声音默认关闭且未创建 AudioContext（按需初始化）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "顶栏喇叭一键开启声音：AudioContext 创建并运行",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "声音设置弹层：主音量 / 环境声 / 警报声 / 三级试听齐备",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "声音分路独立可调：环境声音量 / 警报声音量 / 讲解音量滑杆齐备",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "声音设置弹层：实时状态标签（雨声 / 排水泵 / 蜂鸣）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "声音设置弹层：「语音讲解」开关存在且默认开启（就绪）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "语音讲解可独立关闭 / 重新开启",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "主音量滑杆调节：显示 60%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "环境声 / 警报声 / 讲解音量独立调节：显示 35% / 50% / 60%，主音量保持 60%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "环境声 / 警报声可独立开关，关闭警报声时禁用试听",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "点击试听 L2：AudioContext 保持运行且未重复创建",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "点击遮罩关闭声音设置弹层",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "AI 摄像头切换条：7 个中文点位名称",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "切换至 CAM-06（塔吊作业区）：离屏画面持续渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "切换回 CAM-02（临边监控）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "快捷选择按钮显示中文短名 + 设备编号",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "快捷选择 RDR-01：右侧显示设备详情与读数",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "设备详情包含安装位置 / 接口 / 阈值等台账字段",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "图层控制弹层打开",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "图层全部开启：计数 4 且“全部标签”数量增加",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "通信链路 / 地下管线 / 覆盖范围开关均为开启态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "点击遮罩关闭图层弹层",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "切换到 2D 正射俯视模式",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "切回 3D 自由视角模式",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "感知网络：ZigBee/4G 拓扑图与全量设备台账",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "设备搜索 “SM-01” 过滤生效",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "无匹配时显示空态提示",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "按“水耦合域”筛选设备",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "筛选切回“全部”恢复全量列表",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ZigBee 节点 B 离线模拟：开关关闭且节点行离线",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ZigBee 节点 B 恢复在线",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "点击设备表行：返回三维场景并定位选中设备",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "分析预警：5 个分析标签页齐备",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "双控结构：判据逐项核对与分量结构渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "降雨耦合：滞后相关、入渗/响应曲线与分析渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "趋势预测：回测命中率与滑动回归窗口展示",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "事件统计：初始状态（零事件）正常渲染不报错",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "事件台账：初始为空态提示，导出按钮禁用",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "分析预警覆盖层可关闭返回总览",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "系统配置：初始未修改时“应用并下发”禁用",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "阈值校验：累计位移 0 触发“需 ≥ 1”且禁止下发",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "阈值修改为 25 mm：应用按钮激活并标注修改项",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "阈值下发成功：出现下发回执且生效摘要更新",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "配置页项目信息：系统全称 / 设计依据 / 组网协议 / 设备台账统计",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "恢复默认阈值：累计位移回到 30 mm 并重新下发",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "预留扩展接入：开启“转子马达”模拟通道",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "预留扩展接入：可再次关闭模拟通道",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "配置页场景注入：点击“模拟降雨”进入开启态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "配置页场景注入：再次点击停止降雨",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "配置页速度档位扩展至 7 档（0.1× – 8×）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "配置页仿真速度切换到 2×",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "顶栏时钟同步显示 ×2 速度",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "底部控制台可切回 1× 速度",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "最慢档 0.1× 可用：顶栏时钟显示 ×0.1 且演练速度同步高亮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "次慢档 0.25× 可用：顶栏时钟显示 ×0.25",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "帮助弹窗：含快捷键与系统说明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "帮助弹窗：含声景还原说明与 M 快捷键",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "帮助弹窗：含语音讲解 / 多点监测 / 演练速度（- / =）说明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "帮助弹窗：速度范围更新为 0.1× – 8× 且说明分路音量",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape 关闭帮助弹窗",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "快捷键 = / -：仿真速度升档至 2× 并降回 1×",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "快捷键 L：标签模式由“关键”循环切换",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "快捷键 L 循环三态后回到关键标签",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "快捷键 M：一键静音 / 恢复声音",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演示开始前引擎处于暂停待命状态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练控制台提供「演练速度」7 档快捷调节（0.1× – 8×）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练速度与仿真速度双向同步（均高亮 4×）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "一键演练启动：顶栏出现“演练中”进度徽章",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练期间手动注入被锁定（场景按钮禁用、出现“停止演练”）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练降雨阶段：声音设置实时显示“雨声”激活",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练语音讲解：字幕条实时显示 + 已下发中文播报",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "语音讲解字幕条位于控制坞上方且不重叠",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练完成：顶栏“演练完成”徽章 + 控制台“全链路已闭环”",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练语音讲解：zh-CN 逐阶段播报（初始化 → 降雨 → … → 完成）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "讲解音量独立生效：主音量 80% × 讲解音量 60% = 48%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练结束：字幕条切换为完成播报并退出播报态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练后趋势预测：回测命中率与实测/外推曲线更新",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练后事件统计：事件总数 / 分级柱图 / 双控结构饼图渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "演练后事件台账：登记多条预警事件",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "导出 CSV：文件名含 pitguard-events，表头与行数完整",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "导出 CSV：首条记录 19 列完整，含设备/等级/触发判据",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "分析预警覆盖层关闭后回到三维总览",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280×720：无横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280×720：语音讲解字幕条不遮挡控制坞（随坞高自适应）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1024×768：窄屏堆叠布局无横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "720×900：移动端单列布局无横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "无 console error",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "无未捕获页面异常（pageerror）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "无失败的网络请求",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "screenshots": [
+    "01-overview.png",
+    "21-sound-settings.png",
+    "22-cctv-multi.png",
+    "02-device-detail.png",
+    "03-layers.png",
+    "04-mode-2d.png",
+    "05-network.png",
+    "06-analysis-dual.png",
+    "07-analysis-coupling.png",
+    "08-analysis-forecast.png",
+    "09-analysis-stats.png",
+    "10-analysis-ledger.png",
+    "11-config-applied.png",
+    "12-help.png",
+    "23-narration.png",
+    "13-demo-live.png",
+    "14-demo-done.png",
+    "15-analysis-forecast.png",
+    "16-analysis-stats.png",
+    "17-analysis-ledger.png",
+    "18-responsive-1280x720.png",
+    "19-responsive-1024x768.png",
+    "20-responsive-720x900.png"
+  ],
+  "consoleWarnings": [
+    "[.WebGL-0x5be400672000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x5be400672000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x5be400672000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x5be400672000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "requestFails": []
+}
